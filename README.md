@@ -1,6 +1,6 @@
 \# \[Darren ] — Business Intelligence Analyst
 
-Focused on turning operational data into reliable reporting.
+Focused on
 
 \## Tools \& Focus Areas
 
