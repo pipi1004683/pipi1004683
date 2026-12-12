@@ -1,4 +1,4 @@
-\# \[Darren ] — Business Intelligence Analyst
+\# \[Darren] — Business Intelligence Analyst
 
 Focused on  turning operational data into reliable reporting and clear decisions.
 
