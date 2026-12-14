@@ -15,4 +15,6 @@ I hope you are well. I focused on turning operational data into reliable reporti
 1\. \*\*Executive KPI Tracker\*\* — Monthly margin and variance reporting.
 
 2\. \*\*Customer Retention Analysis\*\* — Cohort trends and churn drivers.
-Here is the lab that demonstrates the utility of these statistical measures for exploring and confirming relationships, which is especially useful in fields such as sales forecasting and data-driven decision-making.
+
+Here is the lab that demonstrates the utility of these statistical measures for exploring and confirming relationships, 
+which is especially useful in fields such as sales forecasting and data-driven decision-making.
